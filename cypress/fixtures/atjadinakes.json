@@ -1,0 +1,59 @@
+[
+    {
+      "name": "__Host-next-auth.csrf-token",
+      "value": "0dffcd2c8545aa3b11007122c290872e856eb480e751a15f0e84e50a15aeba88",
+      "domain": "app-dev.jadinakes.id",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true
+    },
+    {
+      "name": "__Secure-next-auth.callback-url",
+      "value": "https%3A%2F%2Fapp-dev.jadinakes.id%2F",
+      "domain": "app-dev.jadinakes.id",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true
+    },
+    {
+      "name": "__Secure-next-auth.session-token",
+      "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..U4YcYFhCZozhli5q.8-ZwPhkukiPv5iEnmn01Srakf5o3u4NY6zI6WWFN0EPr04jZuTTctosWIj_A20U4Ue661uiYp7zbvrmgx45ioPFxuzF7W-hUpTS8aRZEeXhzueVNFGNlYxm6Jd6Syo0sY6Q1qVTJjQ6YIwVy-OcucMx3WQKoSd4sDHSJylwxajQ9XmWPQCFfTNy0odmjpRMPxs0R3VJu46KQJpgioDK94Lthouyfu9DqPmNxxV1x3KbMng0FzJKU17J9iAphpKy3adT9UXqC1CV2eilmjRQXLKvLt7mSVg6EFxVaSHJEBHjRhal_SlD-NWyTKRkd34BBGV2U3ljBlA9I9bA8y353tQHqFdpOnKbUK53YOxLXUwYdVT7VA5OUv1ixVJdO2uMmRAO12J4CzGUQpHuM_f4CkpFYmzE02RhrdIJcN2w7K_E1RWXYLMOUKmIFa1gGK6wPJdaKKfCmPdoMLmDpiuehX4dkoS3ayEbYzIHeIzbN01IggNTkfXKYxMnrnJk5Z2F03xrlC4ws8UsCeXiVEpnKCnl3CWiTxf5q5WsxEpZDh7ZiTh5YeXslRqoXZ1Ye2DKvle586u1fgr4rVHQjUNKnrABjWlK6iK2N2uBcfeTQr6TCVGyinIy8JnkvaE9S0clqjua-H_W0oLCp-Dizr_nqH8U6F9RGqGoTBL020L-jzRSCBG1BX39dAjMZRez7N7SHi1yMyMlBx8o752nhusj2EYKGoqc4L1xzlbnxegKqfswiFPuh-QIkT0ng-8ZziUSVQWB4p18hoXmFWQiOHcdzjDsGG5ClqWB451GWRFmyMtYe8AXl32kgbOvAwtjox3s9Q8UikYZqng0tPOreUXyArxdU3Yrzzmf0KKXNsg4MOvnaMbpir5kJE5z4ZkfVoLC7Ruu9ZoCNMgAhYWuEv8D2_i0oizXA2mbk_Qq4C6bPF9YthA6VpJSR8HL9SjrfNDXHMzeF07DpN0_KSGjHp49gIWHXYP8X2wkeTbsNQ2M9JDvJrYgnYjClWm0lHfyuX0tgHD2SAEpXVQwnDV4gnMiCX0ZalXh6bao3ujb21HsBUvuzskrairv4sQ07mykxgKZlefs6scx82hPXkwn79WbU5pD1C8pw5Qs74FfRLLEBHycJMpZfXxvPFpstVFL9asynhItBwlVYBFYh-3QE2PF5pAITvDB9x0fYI8uf22abFn2q_TiZRI9hiN2-ZbpQ5oC2mq5DM741m1AviBT9nTX-vNu0Gyh8FklYjYPkcWlhPDI8w11oCaCOpz9uZ819EKAndCzx4TjzWiz5nXyhp2YaWxHrvBr99FSzIxvkL0KQCoV5YshDv4o-BaANeIPkgWZHGU59Tl1-PBeXfThDYv57mBxQDW1DTrqaLuvEku05JUcZZAovoLwjQTCbbeEvu3So5VuLCteejv-HuyuhcQ_AVer1M60XXF4e15O4xjqDeFFAIqKsQcvfKYpT7VJKrnMVHptvyzykKNSQRBiXpqETBQwuTqTx7OqmvjUf0t4PuNsEsNL94F63HYmvUHCHI__TdTmDJ38DUoW7fb9tWm1LS247cYmDI1rD0U6DBnC48TN5LfzWU-RELJl-eMPRxdTGE43e9Lc1jq5aFiMrJzrjA9TYgeY0ubnnjxKmKpuueZsU59vN2iTlsZOiiG2hEOvlx2A6ALVIWABL53skJLxa-veXQxoiFhHe2JbdOjOT4h0HbMaT_9X8LkJhkZhmE4_S05H7wbpSXWUO4C6YxbPHisVdzCJqLR9CI76NmwR8Z7oiuyGnoHxy-uiONfuinQshPhfjmtaZ91sOrhaDEE4y999S4L4cPVuTkkfrrHz3k1SSeyNyRkWs7i4UtimxfnctAnJK849up_skkwO4KuWByL1p7gHGcmJccdKY6lechnjLjvkXTkTochoTb-OKhsZC3XRmcBGqRzGtrL-bjan-R3Mb47pFi0z2vJreK6vjjs9ETUBkQn3UhBkaPDg0x4ev5O-clsde6DAov1ijeWarMRIu8YGo-ipj6xUneEp_F5rmxz07KDh2jH0HaQwZbvwzzAjwKpak.3r4ZL_I6n2Qa4TGPnM7ejA",
+      "domain": "app-dev.jadinakes.id",
+      "path": "/",
+      "httpOnly": true,
+      "secure": true
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1302572917.1720405046",
+      "domain": ".jadinakes.id",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false
+    },
+    {
+      "name": "_ga_6NDTL61H45",
+      "value": "GS1.1.1738352887.120.0.1738352887.0.0.0",
+      "domain": ".jadinakes.id",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false
+    },
+    {
+      "name": "_ga_GYJ1KM66QX",
+      "value": "GS1.1.1739351969.35.1.1739352028.0.0.0",
+      "domain": ".jadinakes.id",
+      "path": "/",
+      "httpOnly": false,
+      "secure": false
+    },
+    {
+      "name": "at",
+      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJqYWRpYXNuLXRva2VuIiwiYXVkIjoiRlRnVFwvUmxcL3ZlTGt6M0paN3h3eW0yN1V4Qjc5T3RYeXd0NHlxd3NRWlZ1N2o1N2I5UFdwOFBMTjJIR2ZSR3QzaGVNSHRmWXArTm1Ea04yWDUzUlwvdVQzZnhNRXdxNjhnWWtTRWVKWm8zd1dCbTg0bW5jSXlDQjRSampENFNhWXdoTWhvVjB1MHFPRTRKM0ZcLzhPK2NmczFCSXN0Mm1rcjd1WVFRcURpbklEST0iLCJqdGkiOiI1NmRjMjc4YmY4NzU0MGJkNGI1NjNkMjc1YjM3M2M1MDJiZjBmNWVmNDUyNjBjODU2YTExMjhhYjU0YWY5MTc5ZWYyNmI0NWFjYzE1Zjg4OSIsInN1YiI6Ik1UQTJOUT09IiwiZGF0YSI6IkdpY2dZaUl4ZkcrR1grNG5Xb0pYRmlCSGxwVVwvNFRCTitzbUg4dHN6b0o1bzN2M1FDak9Lb0h3YmZvOGVOdWRNUnBhSFpIM1ZuWmtuXC9zZzFNalpsRW5UYU1XVXBLOEFDMXA3OEVTVTM1Z1hMMVlhZDdCTlFWV1d5Mko5ejV1RFpHTmdnQ3hOdWZONmpHVWVPdFBxWnpQWUc0dFhibzN6VFwvQTlhSDVFWkFNZz0iLCJpYXQiOjE3MzczNTYwNTcsIm5iZiI6MTczNzM1NjA1NywiZXhwIjoxNzY4NDYwMDU3LCJzY29wZXMiOltdfQ.ghBBxzDfD0CIh_xGLSWnnC-cKQnRiPyZpOvRC_AKQdtCnWCA1oEVrA7e_9pljzh8pdSy5W3sapg2jrydYxwXs6VZ5ct63UOCXvhPcj6ch2A49y67MAxyjPodZqWGheYZRinUZF2G7g9TXj52fC14grC9Mr79hI6h4p6dVolF6LI",
+      "domain": ".jadinakes.id",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    }
+  ]
+  
